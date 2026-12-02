@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Entornos virtuales
+.venv/
+venv/
+
+# Credenciales
+.env
+.env.*
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# Archivos temporales
+*.log
+*.tmp
+temp/
+uploads/
+
+# Modelos distribuidos por separado
+*.keras
+*.pkl
+
+# Datos de entrenamiento
+datasets/

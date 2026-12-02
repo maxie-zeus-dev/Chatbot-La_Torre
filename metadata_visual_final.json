@@ -1,0 +1,47 @@
+{
+    "version": "3.0",
+    "arquitectura": "EfficientNetB0",
+    "tecnica": "Transfer Learning + Fine-tuning",
+    "archivo_modelo": "efficientnet_condominio_final.keras",
+    "criterio_seleccion": "Menor pérdida de validación",
+    "dataset": {
+        "fuente": "RDD2022",
+        "total_imagenes": 400,
+        "entrenamiento": 280,
+        "validacion": 60,
+        "prueba": 60
+    },
+    "entrada": {
+        "alto": 224,
+        "ancho": 224,
+        "canales": 3,
+        "rango_pixeles": [
+            0,
+            255
+        ]
+    },
+    "categorias": [
+        "grieta_longitudinal",
+        "grieta_transversal",
+        "grieta_cocodrilo",
+        "bache"
+    ],
+    "metricas_prueba": {
+        "Modelo": "Fine-tuning",
+        "Accuracy": 0.6,
+        "Precision": 0.6034690799396681,
+        "Recall": 0.6,
+        "F1-score": 0.600297619047619,
+        "Aciertos": 36,
+        "Tiempo total (s)": 11.117262819000189,
+        "Tiempo promedio (ms)": 185.28771365000316
+    },
+    "limitaciones": [
+        "Clasificación limitada a cuatro categorías.",
+        "No identifica imágenes sin daños.",
+        "No identifica imágenes ajenas al dominio.",
+        "No determina la gravedad del daño.",
+        "Requiere validación humana.",
+        "Generalización al entorno condominal no validada."
+    ]
+}

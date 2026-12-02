@@ -1,0 +1,17 @@
+{
+    "version": "1.0",
+    "tipo_agente": "reactivo_basado_en_reglas",
+    "nlp": {
+        "umbral_margen_decision": 0.4,
+        "detectar_vector_vacio": true,
+        "solicitar_aclaracion": true
+    },
+    "vision": {
+        "umbral_puntuacion": 0.6,
+        "requiere_validacion_humana": true
+    },
+    "seguridad": {
+        "permitir_acciones_administrativas": false,
+        "confirmar_incidencias_automaticamente": false
+    }
+}
